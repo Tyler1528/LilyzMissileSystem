@@ -7,7 +7,50 @@ Beginner Installation Guide
 本教學提供給第一次接觸 UAD MOD 的玩家。
 
 如果你從來沒有安裝過 MOD，也沒有關係，請依照以下步驟操作。
+# Lilyz Missile System（LMS）
 
+Ultimate Admiral: Dreadnoughts 飛彈模組
+
+## 關於安裝這件事……
+
+原本以為安裝 MOD 是一件很簡單的事情，直到我自己站在新手的角度進行了一次安裝壓力測試，才發現事情沒有想像中那麼簡單。XD
+
+```mermaid
+flowchart TD
+    subgraph A["作者原本想像的流程"]
+        A1["下載 LMS"] --> A2["放入 Mods 資料夾"]
+        A2 --> A3["開始遊戲！"]
+    end
+
+    subgraph B["新手實際面對的流程"]
+        B1["下載 MelonLoader"] --> B2["安裝 MelonLoader"]
+        B2 --> B3["尋找並安裝 TAF"]
+        B3 --> B4["下載 LMS"]
+        B4 --> B5["準備 PowerShell 7"]
+        B5 --> B6["輸入指令與遊戲路徑"]
+        B6 --> B7["安裝 LMS 並合併資料表"]
+        B7 --> B8["確認 MOD 正常載入"]
+        B8 --> B9["終於可以開始遊戲了！"]
+    end
+
+    style A3 fill:#d4edda,stroke:#528b60,color:#23452c
+    style B9 fill:#d4edda,stroke:#528b60,color:#23452c
+    style B3 fill:#fff3cd,stroke:#c9a227,color:#665000
+    style B5 fill:#fff3cd,stroke:#c9a227,color:#665000
+    style B6 fill:#fff3cd,stroke:#c9a227,color:#665000
+```
+
+沒錯，連作者自己都覺得麻煩。
+
+由於我長期使用已經安裝好各種前置工具的遊戲環境，沒有注意到第一次接觸 MOD 的玩家會遇到這麼多問題。
+
+因此，下方特別準備了一份零基礎 Q&A 安裝教學，後續也會視情況改善安裝流程。
+
+目前仍然是公開測試版本，還請各位輕點鞭打。
+
+**[LMS 最新版本下載](https://github.com/Tyler1528/LilyzMissileSystem/releases/latest)**
+
+---
 ---
 
 ## Q01：我想玩飛彈 MOD，需要下載什麼？
