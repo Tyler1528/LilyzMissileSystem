@@ -46,7 +46,7 @@ flowchart TD
 
 因此，下方特別準備了一份零基礎 Q&A 安裝教學，後續也會視情況改善安裝流程。
 
-目前仍然是公開測試版本，還請各位輕點鞭打。
+目前仍然是公開測試版本，還頗抱歉。
 
 **[LMS 最新版本下載](https://github.com/Tyler1528/LilyzMissileSystem/releases/latest)**
 
